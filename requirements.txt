@@ -1,0 +1,9 @@
+streamlit
+pandas
+scikit-learn
+plotly
+scikit-fuzzy
+networkx
+sqlalchemy
+alembic
+fpdf2
